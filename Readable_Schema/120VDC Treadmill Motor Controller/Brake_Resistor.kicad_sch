@@ -2261,6 +2261,36 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "1.266V"
+		(exclude_from_sim no)
+		(at 63.246 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7847b1b0-b68f-452c-b0ae-12fb4b8d50f1")
+	)
+	(text "1.487V"
+		(exclude_from_sim no)
+		(at 63.5 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9fa9e7fe-f7bb-4410-8d3c-c6dcbde10510")
+	)
+	(text "If 170V is higher than 200V, it goes low, if not it's high"
+		(exclude_from_sim no)
+		(at 109.22 128.524 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b0acfbbb-e965-4914-8065-d6181836f52d")
+	)
 	(junction
 		(at 157.48 104.14)
 		(diameter 0)

@@ -1,4 +1,8 @@
 (sym_lib_table
   (version 7)
   (lib (name "Treadmill_Comp")(type "KiCad")(uri "${KIPRJMOD}/Treadmill_Comp.kicad_sym")(options "")(descr ""))
+  (lib (name "4C Screw Terminal")(type "KiCad")(uri "C:/Users/plitsey/Downloads/TB001_500_04BE/TB001-500-04BE.kicad_sym")(options "")(descr ""))
+  (lib (name "10uF Electrolytic")(type "KiCad")(uri "C:/Users/plitsey/Downloads/860020372001/WCAP-ATG5_5X11.kicad_sym")(options "")(descr ""))
+  (lib (name ".1uF MLCC")(type "KiCad")(uri "C:/Users/plitsey/Downloads/885012207045/WCAP-CSGP_0805_H0.8.kicad_sym")(options "")(descr ""))
+  (lib (name "IPP200N25N3-G")(type "KiCad")(uri "C:/Users/plitsey/Downloads/IPP200N25N3G/IPP200N25N3G.kicad_sym")(options "")(descr ""))
 )

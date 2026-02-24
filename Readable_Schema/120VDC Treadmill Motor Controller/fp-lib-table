@@ -2,4 +2,6 @@
   (version 7)
   (lib (name "Footprints_TMC")(type "KiCad")(uri "${KIPRJMOD}/Footprints_TMC.pretty")(options "")(descr ""))
   (lib (name "Treadmill_Feet")(type "KiCad")(uri "${KIPRJMOD}/Treadmill_Feet.pretty")(options "")(descr ""))
+  (lib (name "10uF Electrolytic")(type "KiCad")(uri "C:/Users/plitsey/Downloads/860020372001")(options "")(descr ""))
+  (lib (name "IPP200N25N3-G")(type "KiCad")(uri "C:/Users/plitsey/Downloads/IPP200N25N3G")(options "")(descr ""))
 )
